@@ -1,4 +1,4 @@
-# Metronome Coach
+# Metronome 
 
 Een slimme Arduino-metronoom die meet hoe je echt oefent.
 
