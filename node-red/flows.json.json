@@ -1,0 +1,731 @@
+[
+    {
+        "id": "78c05503903f8aed",
+        "type": "tab",
+        "label": "Flow 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "de964bf62e459be5",
+        "type": "ui_tab",
+        "name": "Tabblad1",
+        "icon": "dashboard",
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "97d0414f603ee6d7",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-light",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#097479",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#0094CE",
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#fafafa",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#1bbfff",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#0094ce",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Node-RED Dashboard",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "25e281ae863be53d",
+        "type": "ui_group",
+        "name": "GROEP1",
+        "tab": "de964bf62e459be5",
+        "order": 1,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "ba496bac6437c81c",
+        "type": "serial-port",
+        "name": "Metronome",
+        "serialport": "COM3",
+        "serialbaud": "9600",
+        "databits": 8,
+        "parity": "none",
+        "stopbits": 1,
+        "waitfor": "",
+        "dtr": "none",
+        "rts": "none",
+        "cts": "none",
+        "dsr": "none",
+        "newline": "\\n",
+        "bin": "false",
+        "out": "char",
+        "addchar": "",
+        "responsetimeout": 10000
+    },
+    {
+        "id": "e3eb7f4a8a1f3eb9",
+        "type": "ui-base",
+        "name": "My Dashboard",
+        "path": "/dashboard",
+        "appIcon": "",
+        "includeClientData": true,
+        "acceptsClientConfig": [
+            "ui-notification",
+            "ui-control"
+        ],
+        "showPathInSidebar": false,
+        "headerContent": "page",
+        "navigationStyle": "default",
+        "titleBarStyle": "default",
+        "showReconnectNotification": true,
+        "notificationDisplayTime": 1,
+        "showDisconnectNotification": true,
+        "allowInstall": false,
+        "allowDebugView": true
+    },
+    {
+        "id": "bf8ee92247f8ea83",
+        "type": "ui-theme",
+        "name": "Default Theme",
+        "colors": {
+            "surface": "#fcfcfd",
+            "primary": "#0d74ce",
+            "bgPage": "#f9f9fb",
+            "groupBg": "#ffffff",
+            "groupOutline": "#d9d9e0"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "12px",
+            "groupGap": "12px",
+            "groupBorderRadius": "4px",
+            "widgetGap": "12px"
+        }
+    },
+    {
+        "id": "42fe2d5c724c4c6d",
+        "type": "ui-page",
+        "name": "Page 1",
+        "ui": "e3eb7f4a8a1f3eb9",
+        "path": "/page1",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "bf8ee92247f8ea83",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": 0,
+                "cols": 3
+            },
+            {
+                "name": "Tablet",
+                "px": 576,
+                "cols": 6
+            },
+            {
+                "name": "Small Desktop",
+                "px": 768,
+                "cols": 9
+            },
+            {
+                "name": "Desktop",
+                "px": 1024,
+                "cols": 12
+            }
+        ],
+        "tabs": [],
+        "untabbedGroups": "tabs",
+        "order": 1,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "05e345491c24667e",
+        "type": "ui-group",
+        "name": "Group 1",
+        "page": "42fe2d5c724c4c6d",
+        "width": 6,
+        "height": 1,
+        "order": 1,
+        "className": "",
+        "visible": true,
+        "disabled": false,
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "0e152053dcbe23a2",
+        "type": "serial in",
+        "z": "78c05503903f8aed",
+        "name": "Metronome",
+        "serial": "ba496bac6437c81c",
+        "x": 90,
+        "y": 320,
+        "wires": [
+            [
+                "5c0eb6cd9c050ecf"
+            ]
+        ]
+    },
+    {
+        "id": "6e3906910aeb9665",
+        "type": "debug",
+        "z": "78c05503903f8aed",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 440,
+        "y": 320,
+        "wires": []
+    },
+    {
+        "id": "5c0eb6cd9c050ecf",
+        "type": "function",
+        "z": "78c05503903f8aed",
+        "name": "Validate message",
+        "func": "// Accept only complete status messages\nconst text = String(msg.payload).trim();\nconst match = text.match(/^S,([01]),(\\d{2,3}),([2-4]),(\\d{1,4}),(\\d{1,4}),(\\d{1,3})$/);\nif (!match) return null;\n\nconst lightRaw = Number(match[5]);\nmsg.payload = {\n    running: match[1] === \"1\",\n    bpm: Number(match[2]),\n    bar: Number(match[3]),\n    pot: Number(match[4]),\n    lightRaw: lightRaw,\n    light: Math.round(lightRaw * 100 / 1023),\n    distance: Number(match[6])\n};\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 270,
+        "y": 320,
+        "wires": [
+            [
+                "6e3906910aeb9665",
+                "0ab9b282c98d147a"
+            ]
+        ]
+    },
+    {
+        "id": "25cbbdbbefa5bb97",
+        "type": "ui-button",
+        "z": "78c05503903f8aed",
+        "group": "05e345491c24667e",
+        "name": "Start",
+        "label": "Start",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "number 1",
+        "payloadType": "str",
+        "topic": "RUN",
+        "topicType": "str",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 50,
+        "y": 440,
+        "wires": [
+            [
+                "0478546040e204db",
+                "5178afad243b7963",
+                "3a2db8a882398c7f"
+            ]
+        ]
+    },
+    {
+        "id": "d883ebac1cad9aec",
+        "type": "ui-button",
+        "z": "78c05503903f8aed",
+        "group": "05e345491c24667e",
+        "name": "Pause",
+        "label": "button",
+        "order": 5,
+        "width": 0,
+        "height": 0,
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "number 0",
+        "payloadType": "str",
+        "topic": "RUN",
+        "topicType": "str",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 50,
+        "y": 520,
+        "wires": [
+            [
+                "0478546040e204db",
+                "5178afad243b7963",
+                "3a2db8a882398c7f"
+            ]
+        ]
+    },
+    {
+        "id": "0478546040e204db",
+        "type": "ui-slider",
+        "z": "78c05503903f8aed",
+        "group": "05e345491c24667e",
+        "name": "TEMPO (BPM)",
+        "label": "slider",
+        "tooltip": "",
+        "order": 4,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "outs": "end",
+        "topic": "BPM",
+        "topicType": "str",
+        "thumbLabel": "true",
+        "showTicks": "always",
+        "min": "40",
+        "max": "208",
+        "step": 1,
+        "className": "",
+        "iconPrepend": "",
+        "iconAppend": "",
+        "color": "",
+        "colorTrack": "",
+        "colorThumb": "",
+        "showTextField": false,
+        "x": 200,
+        "y": 440,
+        "wires": [
+            [
+                "48574e424d981709"
+            ]
+        ]
+    },
+    {
+        "id": "5178afad243b7963",
+        "type": "ui-slider",
+        "z": "78c05503903f8aed",
+        "group": "05e345491c24667e",
+        "name": "Beats per bar",
+        "label": "slider",
+        "tooltip": "",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "outs": "end",
+        "topic": "SIG",
+        "topicType": "str",
+        "thumbLabel": "true",
+        "showTicks": "always",
+        "min": "2",
+        "max": "4",
+        "step": 1,
+        "className": "",
+        "iconPrepend": "",
+        "iconAppend": "",
+        "color": "",
+        "colorTrack": "",
+        "colorThumb": "",
+        "showTextField": false,
+        "x": 200,
+        "y": 480,
+        "wires": [
+            [
+                "48574e424d981709"
+            ]
+        ]
+    },
+    {
+        "id": "3a2db8a882398c7f",
+        "type": "ui-slider",
+        "z": "78c05503903f8aed",
+        "group": "05e345491c24667e",
+        "name": "Light limit (%)",
+        "label": "slider",
+        "tooltip": "",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "outs": "end",
+        "topic": "LUM",
+        "topicType": "str",
+        "thumbLabel": "true",
+        "showTicks": "always",
+        "min": 0,
+        "max": "100",
+        "step": 1,
+        "className": "",
+        "iconPrepend": "",
+        "iconAppend": "",
+        "color": "",
+        "colorTrack": "",
+        "colorThumb": "",
+        "showTextField": false,
+        "x": 200,
+        "y": 520,
+        "wires": [
+            [
+                "48574e424d981709"
+            ]
+        ]
+    },
+    {
+        "id": "48574e424d981709",
+        "type": "function",
+        "z": "78c05503903f8aed",
+        "name": "Build command",
+        "func": "if (msg.topic === \"LUM\") flow.set(\"lightLimit\", Number(msg.payload));\n// Example: BPM + 120 becomes \"BPM:120\"\nmsg.payload = msg.topic + \":\" + msg.payload + \"\\n\";\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 380,
+        "y": 480,
+        "wires": [
+            [
+                "3b5fc9be3c808f5e"
+            ]
+        ]
+    },
+    {
+        "id": "3b5fc9be3c808f5e",
+        "type": "serial out",
+        "z": "78c05503903f8aed",
+        "name": "",
+        "serial": "ba496bac6437c81c",
+        "x": 550,
+        "y": 480,
+        "wires": []
+    },
+    {
+        "id": "0ab9b282c98d147a",
+        "type": "function",
+        "z": "78c05503903f8aed",
+        "name": "Show live values",
+        "func": "const d = msg.payload;\nconst limit = flow.get(\"lightLimit\") ?? 10;\nconst status = d.light < limit ? \"TOO DARK\" : \"Light OK\";\n\nreturn [\n    { payload: d.bpm },\n    { payload: d.light },\n    { payload: Math.min(d.distance, 150) },\n    { payload: status + \" (raw \" + d.lightRaw + \" = \" + d.light + \" %)\" }\n];",
+        "outputs": 4,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 290,
+        "y": 140,
+        "wires": [
+            [
+                "e311b645685110f2"
+            ],
+            [
+                "f0962bc3eea5dedf"
+            ],
+            [
+                "042a4a1aa35885d0"
+            ],
+            [
+                "dfa8d551727b4783"
+            ]
+        ]
+    },
+    {
+        "id": "e311b645685110f2",
+        "type": "ui-gauge",
+        "z": "78c05503903f8aed",
+        "name": "Tempo",
+        "group": "05e345491c24667e",
+        "order": 0,
+        "value": "payload",
+        "valueType": "msg",
+        "width": 3,
+        "height": 3,
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "gauge",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "units",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "4",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "7",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": "40",
+        "max": "208",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 470,
+        "y": 80,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "f0962bc3eea5dedf",
+        "type": "ui-gauge",
+        "z": "78c05503903f8aed",
+        "name": "Light (%)",
+        "group": "05e345491c24667e",
+        "order": 0,
+        "value": "payload",
+        "valueType": "msg",
+        "width": 3,
+        "height": 3,
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "gauge",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "units",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "4",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "7",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": "100",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 480,
+        "y": 120,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "042a4a1aa35885d0",
+        "type": "ui-gauge",
+        "z": "78c05503903f8aed",
+        "name": "Distance (cm)",
+        "group": "05e345491c24667e",
+        "order": 0,
+        "value": "payload",
+        "valueType": "msg",
+        "width": 3,
+        "height": 3,
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "gauge",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "units",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "4",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "7",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": "150",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 500,
+        "y": 160,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "dfa8d551727b4783",
+        "type": "ui-text",
+        "z": "78c05503903f8aed",
+        "group": "05e345491c24667e",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "name": "Light status",
+        "label": "text",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 490,
+        "y": 200,
+        "wires": []
+    },
+    {
+        "id": "e2f755a8d5e8a66f",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-dashboard": "3.6.6",
+            "node-red-node-serialport": "2.0.3",
+            "@flowfuse/node-red-dashboard": "1.40.1"
+        }
+    }
+]
